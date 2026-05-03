@@ -80,7 +80,7 @@ export default function Intro() {
             speed={50}
             repeat={Infinity}
           /></span> with{" "}
-        <span className="font-bold">3 years</span> of experience. I enjoy
+        <span className="font-bold">4 years</span> of experience. I enjoy
         building <span className="italic">sites & web apps.</span>
         {/* . My focus is{" "}
         <span className="underline">React (Next.js)</span>. */}
