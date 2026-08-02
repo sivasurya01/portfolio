@@ -82,8 +82,6 @@ export default function Intro() {
           /></span> with{" "}
         <span className="font-bold">4 years</span> of experience. I enjoy
         building <span className="italic">sites & web apps.</span>
-        {/* . My focus is{" "}
-        <span className="underline">React (Next.js)</span>. */}
       </motion.h1>
 
       <motion.div

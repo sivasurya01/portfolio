@@ -19,26 +19,8 @@ export default function About() {
     >
       <SectionHeading>About me</SectionHeading>
       <p className="mb-3 text-justify">
-        After graduating with a degree in{" "}
-        <span className="font-medium">Engineering</span>, I decided to pursue my
-        passion for programming. I am joined to Wahmi Software and Solution Became learned{" "}
-        <span className="font-medium">full-stack web development</span>.{" "}
-        <span className="">My favorite part of programming</span> is the
-        problem-solving aspect. I <span className="underline">love</span> the
-        feeling of finally figuring out a solution to a problem. My core stack
-        is{" "}
-        <span className="font-medium">
-          React, Next.js, Node.js, .Net and MongoDB,Firebase, MS Sql
-        </span>
-        . I am also familiar with TypeScript. I am always looking to
-        learn new technologies. I am currently looking for a{" "}
-        <span className="font-medium">full-time position</span> as a software
-        developer.
-      </p>
-
-      <p>
-        <span className="">When I'm not coding</span>,{" "}
-        <span className="font-medium">learning new things</span>.
+        After graduating with a degree in Engineering, I have 4 years of experience as a Senior Software Engineer at HCLTech, contributing to innovative and impactful projects. I am proficient in both front-end and back-end technologies and specialize in developing user-centric applications while optimizing performance. My technical expertise includes HTML, CSS, JavaScript, jQuery, React, .NET Core, and Microsoft SQL Server.
+        I am passionate about leveraging technology to solve real-world problems and enjoy collaborating with cross-functional teams to deliver high-quality solutions. I am always eager to learn new technologies, enhance my skills, and explore new opportunities in the tech industry. I look forward to connecting with professionals and contributing to innovative projects.
       </p>
     </motion.section>
   );
